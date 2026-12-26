@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زیادکردنی خواردن</title>
+    <style>
+        * { box-sizing: border-box; font-family: Tahoma, Arial, sans-serif; }
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f5f5f4; padding: 20px; }
+        .card { width: 100%; max-width: 460px; background: #fff; padding: 28px; border-radius: 20px; box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+        h2 { margin: 0 0 18px; color: #c2410c; }
+        label { display: block; font-weight: bold; margin: 12px 0 6px; font-size: 14px; }
+        input, select, textarea { width: 100%; padding: 11px 13px; border: 1.5px solid #d6d3d1; border-radius: 10px; font-size: 15px; }
+        .row { display: flex; gap: 10px; margin-top: 20px; }
+        button, .back { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: bold; text-decoration: none; border: 0; cursor: pointer; font-size: 15px; }
+        button { background: #16a34a; color: #fff; }
+        .back { background: #e7e5e4; color: #1c1917; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>زیادکردنی خواردنی نوێ</h2>
+        <form method="POST">
+            <label>ناوی خواردن</label>
+            <input type="text" name="name" required placeholder="بۆ نموونە: شفتە">
+            <label>جۆر</label>
+            <select name="category">
+                <option value="برنج و پڵاو">برنج و پڵاو</option>
+                <option value="شلە و خورشت">شلە و خورشت</option>
+                <option value="گۆشت">گۆشت</option>
+                <option value="خواردنی بە تەنیا">خواردنی بە تەنیا</option>
+                <option value="ئەوانی تر">ئەوانی تر</option>
+            </select>
+            <label>لینکی وێنە (ئارەزوومەندانەیە)</label>
+            <input type="text" name="image" placeholder="بەتاڵی بهێڵە با وێنەی خۆی دروست بکات">
+            <label>پێداویستی و وردەکاری</label>
+            <textarea name="description" rows="3" placeholder="کەرەستەکانی خواردنەکە..."></textarea>
+            <div class="row">
+                <button type="submit">خەزنکردن</button>
+                <a class="back" href="/home">گەڕانەوە</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

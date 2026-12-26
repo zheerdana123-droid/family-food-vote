@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>چوونەژوورەوە - خواردنی ماڵەوە</title>
+    <style>
+        * { box-sizing: border-box; font-family: Tahoma, Arial, sans-serif; }
+        body {
+            margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+        }
+        .box {
+            width: 390px; background: #fff; padding: 34px 28px; border-radius: 22px;
+            box-shadow: 0 18px 45px rgba(154, 52, 18, 0.14); text-align: center;
+        }
+        h1 { margin: 0 0 8px; color: #c2410c; font-size: 28px; }
+        p { margin: 0 0 22px; color: #57534e; font-size: 15px; }
+        input {
+            width: 100%; padding: 14px 16px; border: 2px solid #e7e5e4; border-radius: 12px;
+            font-size: 16px; margin-bottom: 14px; outline: none;
+        }
+        input:focus { border-color: #ea580c; }
+        button {
+            width: 100%; padding: 14px; border: 0; border-radius: 12px;
+            background: #ea580c; color: #fff; font-size: 16px; font-weight: bold; cursor: pointer;
+        }
+        button:hover { background: #c2410c; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🍽️ خواردنی ماڵەوە</h1>
+        <p>ناوی خۆت بنووسە بۆ هەڵبژاردنی خواردنی ئەمڕۆ</p>
+        <form method="POST">
+            <input type="text" name="name" required placeholder="بۆ نموونە: ژیر، دایک، باوک...">
+            <button type="submit">بڕۆ بۆ هەڵبژاردنی خواردن</button>
+        </form>
+    </div>
+</body>
+</html>
